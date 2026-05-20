@@ -1,0 +1,16 @@
+{
+  "name": "motogp",
+  "version": "1.0.0",
+  "description": "MotoGP racing website built with Node.js, Express, and EJS",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ejs": "^3.1.10"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

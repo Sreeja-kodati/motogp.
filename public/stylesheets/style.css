@@ -1,0 +1,106 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8f8f8;
+  color: #222;
+  margin: 0;
+}
+
+header {
+  background: #111;
+  color: #fff;
+  padding: 1.2rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  color: gold;
+  text-shadow: 2px 2px 5px red;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: gold;
+  text-decoration: underline;
+}
+
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+footer {
+  background: #222;
+  color: #ddd;
+  padding: 10px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.hero img {
+  width: 70%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.member {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  padding: 15px;
+  width: 220px;
+}
+
+.member img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.riders-page table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 70%;
+}
+
+.riders-page th, .riders-page td {
+  border: 2px solid #333;
+  padding: 10px;
+}
+
+.riders-page th {
+  background: #222;
+  color: #fff;
+}
+
+.sponsor-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.sponsor-grid img {
+  width: 120px;
+  transition: transform 0.3s;
+}
+
+.sponsor-grid img:hover {
+  transform: scale(1.1);
+}
